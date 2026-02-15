@@ -1,0 +1,8 @@
+{
+  "name": "Digital Ai",
+  "description": "A high-performance AI studio for YouTubers and marketers to create viral videos, thumbnails, and voices using the latest Gemini and Veo models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
